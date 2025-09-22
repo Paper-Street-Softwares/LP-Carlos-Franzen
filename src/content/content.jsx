@@ -1,4 +1,6 @@
 import logo from "../assets/imgs/logo/logo.webp";
+import logoFooter from "../assets/imgs/logo/logoFooter.webp";
+
 import heroImgPhone from "../assets/imgs/hero/personImg.webp";
 import heroImgDesktop from "../assets/imgs/hero/bgHeroInfluencer.webp";
 import bgHeroImg from "../assets/imgs/hero/bgHeroInfluencer.webp";
@@ -46,6 +48,7 @@ import imgTestimonial4 from "../assets/imgs/testimonials/deposition4.webp";
 import { Briefcase, Gavel } from "lucide-react";
 import { Users } from "lucide-react";
 import { FileText } from "lucide-react";
+import LogoFooter from "../components/sectionElements/footer/LogoFooter";
 
 const currentYear = new Date().getFullYear();
 
@@ -580,6 +583,7 @@ const content = {
       paragraph: "Clique aqui caso tenha mais dúvidas",
     },
     footer: {
+      LogoFooter: logoFooter,
       copyrightLine: ` ${currentYear} - ${infos.name} - Todos os direitos reservados`,
       footerDivulgacaoText: "Gostaria de ter um site como este? Clique aqui",
       midSectionName: "Até mais",
